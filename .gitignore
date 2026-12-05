@@ -1,3 +1,6 @@
+# Repositório independente (mantido em https://github.com/Igorx26/api-nest)
+api_nest/
+
 # Dependencies
 node_modules/
 .pnp
