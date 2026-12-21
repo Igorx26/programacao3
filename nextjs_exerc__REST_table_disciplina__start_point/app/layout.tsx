@@ -1,4 +1,3 @@
-// @ts-expect-error Next.js loads global CSS as a side effect.
 import "./globals.css";
 import { Inter } from "next/font/google";
 
